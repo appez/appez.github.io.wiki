@@ -29,11 +29,11 @@
 * This is not an exhaustive list but will give you a good idea as to what we are looking for.
 
 ### Rules/Guidelines:
-* Team of maximum two students can participate. Only students are allowed to participate.
+* Only students are allowed to participate.
+* Team of maximum two students can participate. Team members name should be declared during registration.
 * All teams retain full ownership of what they have created during the Hackathon.
 * It’s compulsory to use appEz framework for application development.
 * Application submission with minimum one platform (Android/iOS/WP) support is allowed.
-* You can make changes to your team members up until the time you submit the final project.
 * Please don't put any kind of password protection on your submission. If we cannot preview a submission, it will be disqualified.
 
 **NOTE:**
