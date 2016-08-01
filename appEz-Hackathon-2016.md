@@ -1,7 +1,7 @@
 ## Welcome to appEz Hackathon 2016. Here are the details for event.
 
 ### Registration details:
-* Last date: 01st Aug, 2016
+* Last date: 03rd Aug, 2016
 * Registration link: https://goo.gl/forms/1KCn6x0HFTjCZ98X2
 
 ### Application submission details:
