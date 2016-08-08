@@ -5,7 +5,7 @@
 * Registration link: https://goo.gl/forms/1KCn6x0HFTjCZ98X2
 
 ### Application submission details:
-* Last date: 08th Aug, 2016
+* Last date: 12th Aug, 2016
 * Submission deliverable's: Application executables & codebase
 * Submission email id: appit.impetus@gmail.com
 
@@ -13,10 +13,10 @@
 * Reach out appEz support team on appit.impetus@gmail.com
 
 ### Results:
-* Winners announcement: Top three applications will be announced on 16th Aug, 2016 at “GitHub appEz Hackathon page”.
-* Award Facilitation to winners: Date will be announced on 16th Aug, 2016 at “GitHub appEz Hackathon page”.
+* Winners announcement: Top three applications will be announced on 19th Aug, 2016 at “GitHub appEz Hackathon page”.
+* Award Facilitation to winners: Date will be announced on 19th Aug, 2016 at “GitHub appEz Hackathon page”.
 * Certificate will be provided to all participants (those who will submit the codebase and executables).
-* Certificate will be given to Student Coordinators (Hemant Tharwani, Jay Srivastava etc.)
+* Certificate will be given to Student Coordinators (Hemant Tharwani, Jay Srivastava, Asheesh etc.)
 * Winners will be invited to Impetus office for Certificate and Award facilitation.
 
 ### Parameters of evaluations:
