@@ -42,6 +42,6 @@ GitHub appEz Hackathon page : https://github.com/appez/appez.github.io/wiki/appE
 # Results:
 We would like to thank all the coordinators and participants for their enthusiasm towards appEz Hackathon. We will be sharing the certificate to all coordinators and participants (those who submitted the code base).
 
-We are glad to announce “ChatterBox” application by team CodeX (Shashwat Malviya & Vishesh Mishra) as winning application of appEz Hachathon. They will be invited to Impetus Indore office for award and certificate facilitation. 
+We are glad to announce “ChatterBox” application by team CodeX (Shashwat Malviya & Vishesh Mishra) as winning application of appEz Hackathon. They will be invited to Impetus Indore office for award and certificate felicitation. 
 
 Many-many congratulations and kudos to Shashwant Malviya and Vishesh Mishra for their good work.
